@@ -9,7 +9,7 @@ on:
 env:
   TF_VAR_environment: "dev"
   TF_IN_AUTOMATION: "true"
-  TF_WORKING_DIR: "terraform/dev"
+  TF_WORKING_DIR: "terraform/infra/dev"
 
 
 jobs:

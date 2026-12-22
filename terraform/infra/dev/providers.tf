@@ -6,9 +6,9 @@ terraform {
     use_lockfile = true
     encrypt      = true
   }
-  required_version = "~>1.16.1"
+  required_version = "~>1.17.3"
 }
 
 provider "aws" {
-  region = "eu-south-2"
+  region = "eu-south-1"
 }
